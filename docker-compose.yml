@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:16
+    container_name: creditunion-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: de
+      POSTGRES_PASSWORD: de
+      POSTGRES_DB: creditunion
+    ports:
+      - "5433:5432"
+    shm_size: 1g
+    volumes:
+      - cudata:/var/lib/postgresql/data
+
+volumes:
+  cudata:
