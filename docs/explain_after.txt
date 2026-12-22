@@ -1,0 +1,11 @@
+                                                                                QUERY PLAN                                                                                 
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using idx_txn_account_ts on transactions  (cost=0.43..16.50 rows=3 width=23) (actual time=0.025..0.049 rows=12 loops=1)
+   Index Cond: ((account_id = 69146) AND (txn_ts >= '2026-11-01 00:00:00+00'::timestamp with time zone) AND (txn_ts < '2026-12-01 00:00:00+00'::timestamp with time zone))
+   Buffers: shared hit=18
+ Planning:
+   Buffers: shared hit=112
+ Planning Time: 0.261 ms
+ Execution Time: 0.077 ms
+(7 rows)
+
